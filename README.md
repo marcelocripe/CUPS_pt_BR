@@ -14,7 +14,7 @@ https://github.com/marcelocripe/CUPS_pt_BR/blob/main/cups_pt_BR.po
 
 
 
-Para utilizar o arquivo "cups_pt_BR.po" da tradução do CUPS da versão 2.5, inicie o Emulador de Terminal na pasta onde está o arquivo que foi baixado.
+Para utilizar o arquivo "cups_pt_BR_??-??-????.po" da tradução do CUPS, inicie o Emulador de Terminal na pasta onde está o arquivo que foi baixado.
 
 Utilize o comando abaixo para renomear o arquivo antigo da tradução "cups_pt_BR.po" que está na pasta do idioma "pt_BR".
 
@@ -23,11 +23,11 @@ Digite o comando abaixo, pressione a tecla "Enter", insira a sua senha se for so
 $ sudo mv /usr/share/cups/locale/pt_BR/cups_pt_BR.po /usr/share/cups/locale/pt_BR/cups_pt_BR_antigo.po
 
 
-Utilize o comando abaixo para copiar o arquivo da tradução "cups_pt_BR.po" para a pasta do idioma "pt_BR".
+Utilize o comando abaixo para copiar o arquivo da tradução "cups_pt_BR_??-??-????.po" para a pasta do idioma "pt_BR".
 
 Digite o comando abaixo, pressione a tecla "Enter", insira a sua senha se for solicitada e pressione a tecla "Enter".
 
-$ sudo cp cups_pt_BR.po /usr/share/cups/locale/pt_BR
+$ sudo cp cups_pt_BR_12-12-2026.po /usr/share/cups/locale/pt_BR/cups_pt_BR.po
 
 
 Para ativar o CUPS no antiX da ISO "full" ou "completa" que tem o sistema de inicialização SysVinit, clique no menu do antiX, percorra os menus "Aplicativos", "Sistema" e clique no menu das "Configurações de Inicialização de Serviços" (Choose Startup Services).
